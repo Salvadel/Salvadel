@@ -13,16 +13,22 @@ Currently building hands-on security labs, offensive security tooling, and machi
     - [AWS Cloud Integration](https://github.com/Salvadel/soc-homelab-environment/blob/main/projects/aws-cloud-integration/README.md) - Monitors a cloud AWS EC2 instance via Wazuh SIEM over an encrypted WireGuard VPN tunnel
     - [Wazuh Investigations](projects/wazuh-investigations/) - Kali attack simulations against Windows 11, investigated in Wazuh and mapped to MITRE ATT&CK.
 
+- <b>[Evo-Shield: GraphGate-IDS Neural Evolution](https://github.com/Salvadel/evoshield-self-evolving-cyber-defence)</b>
+  - A self-adapting, graph-based neural network intrusion detection system designed to improve detection of previously unseen attacks.
+
 - <b>[Credential Attack Simulation Tool](https://github.com/Salvadel/Credential_Attack_Simulation_Tool)</b>
   - Python-based tool simulating dictionary and brute-force attacks to evaluate authentication vulnerability and password policy strength, full app & GUI.
 
 - <b>[ML-Based Phishing Email Detection System](https://github.com/Salvadel/phish-detect)</b>
   - Machine learning classifier trained to distinguish malicious from legitimate emails using keyword and linguistic analysis
+ 
+- <b>[NetMetrics](https://github.com/Salvadel/NetMetrics)</b>
+  - A Python-based network performance analysis tool for measuring and comparing TCP and UDP goodput, round-trip latency, and packet loss through graphical desktop or command-line interfaces.
 
 <h2>👨‍💻 Software Development Projects</h2>
 
 - <b>[Inventory Management App](https://github.com/Salvadel/inventory-manager)</b>
-  - Inventory management app built with Python, including secure authentication, vendor/category management, built using Agile/Scrum
+  - Inventory management app built with Python, including secure authentication and vendor/category management, built using Agile/Scrum
 
 - <b>[Cessna 172 Skyhawk Computational Database](https://github.com/FlightSimMex/CS223-Final)</b>
   - Relational database system for storing and querying Cessna 172 flight performance and operational data
