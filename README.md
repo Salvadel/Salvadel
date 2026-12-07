@@ -33,8 +33,6 @@ Currently building hands-on security labs, offensive security tooling, and machi
 - <b>[Cessna 172 Skyhawk Computational Database](https://github.com/FlightSimMex/CS223-Final)</b>
   - Relational database system for storing and querying Cessna 172 flight performance and operational data
 
-- <b>[RGB Controlled Mini Ground-Bot Vehicle](https://github.com/Salvadel/arduino-rgb-ground-bot)</b>
-  - Arduino-based ground vehicle with programmable RGB control, motor driver integration, and RGB sensor operation
 
 <h2>📄 Certifications: </h2>
 
